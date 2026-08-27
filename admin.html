@@ -31,9 +31,14 @@
           <label for="photo">Attach photos <span>(optional, you can choose more than one)</span></label>
           <input id="photo" type="file" accept="image/*" multiple />
           <button class="button" type="submit">Publish post <span>→</span></button>
+          <button class="text-button hidden" id="cancel-edit" type="button">Cancel editing</button>
           <button class="text-button" id="sign-out" type="button">Sign out</button>
           <p class="form-message" id="post-message" role="status"></p>
         </form>
+        <section class="admin-posts hidden" id="admin-posts">
+          <h2>Your posts</h2>
+          <div id="admin-post-list"></div>
+        </section>
       </section>
     </main>
     <script src="admin.js"></script>
